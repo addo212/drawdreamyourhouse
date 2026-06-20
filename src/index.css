@@ -1,0 +1,6 @@
+/* Reset minimal. Gaya utama ada di App.css */
+:root {
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
